@@ -177,4 +177,4 @@ Después, abrirlo en IntelliJ IDEA, cargar Maven y ejecutar las instrucciones an
 
 ## Vídeo explicativo
 
-Pendiente de incorporación del enlace al vídeo, de duración máxima de 7 minutos.
+https://youtu.be/Y71uP2_W_TY
